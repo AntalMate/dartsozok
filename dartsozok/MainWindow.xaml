@@ -16,6 +16,7 @@
             <Label x:Name="nev"/>
             <Label Content="Világbajnoki győzelmek:" />
             <TextBox x:Name="gyozelem" />
+            <Button Content="Mentés" Click="mentes"/>
             <Button Content="Saját magam hozzáadása" Click="hozzaadas" />
             <Button Content="Törlés" Click="törlés" />
         </StackPanel>

@@ -66,5 +66,17 @@ namespace dartsozok
                 loadPlayers();
             }
         }
+
+        private void mentes(object sender, RoutedEventArgs e)
+        {
+            if (dg.SelectedItem is Player)
+            {
+                Player p = dg.SelectedItem as Player;
+                p.world_ch_won = int.Parse(gyozelem.Text);
+                var t = client.PutAsJsonAsync(url + p.id, p);
+                loadPlayers();
+
+            }
+        }
     }
 }

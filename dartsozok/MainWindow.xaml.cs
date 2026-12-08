@@ -1,4 +1,6 @@
-﻿using System.Text;
+﻿using System.Net.Http;
+using System.Net.Http.Json;
+using System.Text;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Data;
@@ -16,9 +18,19 @@ namespace dartsozok
     /// </summary>
     public partial class MainWindow : Window
     {
+        private readonly string url = "https://darts.sulla.hu/darts/";
+        private HttpClient client=new HttpClient();
+        List<Player> players = new List<Player>();
         public MainWindow()
         {
             InitializeComponent();
+            loadPlayers();
+        }
+
+        private async void loadPlayers()
+        {
+            players=await client.GetFromJsonAsync<List<Player>>(url);
+            dg.ItemsSource = players;
         }
     }
 }

@@ -17,6 +17,7 @@
             <Label Content="Világbajnoki győzelmek:" />
             <TextBox x:Name="gyozelem" />
             <Button Content="Saját magam hozzáadása" Click="hozzaadas" />
+            <Button Content="Törlés" Click="törlés" />
         </StackPanel>
         <DataGrid Grid.Column="1" x:Name="dg" SelectionChanged="kivalasztas"/>
     </Grid>

@@ -56,5 +56,15 @@ namespace dartsozok
                 MessageBox.Show(ex.Message);
             }
         }
+
+        private void törlés(object sender, RoutedEventArgs e)
+        {
+            if(dg.SelectedItem is Player)
+            {
+                Player p = dg.SelectedItem as Player;
+                var t = client.DeleteAsync(url + p.id);
+                loadPlayers();
+            }
+        }
     }
 }

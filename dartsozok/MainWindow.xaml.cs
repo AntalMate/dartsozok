@@ -32,5 +32,12 @@ namespace dartsozok
             players=await client.GetFromJsonAsync<List<Player>>(url);
             dg.ItemsSource = players;
         }
+
+        private void kivalasztas(object sender, SelectionChangedEventArgs e)
+        {
+            Player p=dg.SelectedItem as Player;
+            img.Source=new BitmapImage(new Uri(p.image_url));
+            nev.Content = p.name;
+        }
     }
 }

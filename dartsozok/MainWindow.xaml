@@ -11,7 +11,10 @@
             <ColumnDefinition Width="200" />
             <ColumnDefinition Width="*" />
         </Grid.ColumnDefinitions>
-
-        <DataGrid Grid.Column="1" x:Name="dg"/>
+        <StackPanel Grid.Column="0">
+            <Image x:Name="img" Width="200" Height="200" />
+            <Label x:Name="nev"/>
+        </StackPanel>
+        <DataGrid Grid.Column="1" x:Name="dg" SelectionChanged="kivalasztas"/>
     </Grid>
 </Window>

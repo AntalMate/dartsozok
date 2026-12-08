@@ -9,11 +9,11 @@ namespace dartsozok
 
         public int id { get; set; }
         public string name { get; set; }
-        public DateTime birth_date { get; set; }
+        public string birth_date { get; set; }
         public int world_ch_won { get; set; }
         public string profile_url { get; set; }
         public string image_url { get; set; }
-        public Player(int id, string name, DateTime birth_date, int world_ch_won, string profile_url, string image_url)
+        public Player(int id, string name, string birth_date, int world_ch_won, string profile_url, string image_url)
         {
             this.id = id;
             this.name = name;

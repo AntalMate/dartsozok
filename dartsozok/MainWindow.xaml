@@ -14,6 +14,9 @@
         <StackPanel Grid.Column="0">
             <Image x:Name="img" Width="200" Height="200" />
             <Label x:Name="nev"/>
+            <Label Content="Világbajnoki győzelmek:" />
+            <TextBox x:Name="gyozelem" />
+            <Button Content="Saját magam hozzáadása" Click="hozzaadas" />
         </StackPanel>
         <DataGrid Grid.Column="1" x:Name="dg" SelectionChanged="kivalasztas"/>
     </Grid>
